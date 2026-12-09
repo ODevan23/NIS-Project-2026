@@ -36,6 +36,7 @@ public class SceneTransititoner : MonoBehaviour
     {
         StartCoroutine(SceneTransition(transitionTimer));
     }
+
     private IEnumerator SceneTransition(float timer)
     {
         float journey = 0f;

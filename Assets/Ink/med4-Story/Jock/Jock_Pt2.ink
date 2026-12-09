@@ -1,6 +1,7 @@
 EXTERNAL Voice1(Audios)
 EXTERNAL Voice2(Audios2)
 EXTERNAL Voice3(Audios3)
+EXTERNAL StartFight()
 
 Hvad vil du nu? Svagpisser.
 ~Voice1("Starting")
@@ -22,6 +23,7 @@ DET DER GIDER JEG KRAFT EMMENDE IK!
 ->Fight
 
 == Fight ==
+~StartFight()
 * [SLÅS!] -> Ends
   
 == Ends ==

@@ -32,6 +32,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/In build/Cutscene Ude og skide.unity
     guid: 6defa9588a6919349bbbff80c6ff9a07
+  - enabled: 1
+    path: Assets/Scenes/In build/Cutscene Beat Up.unity
+    guid: 68da654021f83c94eb52836a3e538261
   - enabled: 0
     path: Assets/Scenes/In build/EndScene.unity
     guid: 898b264709a8cca42a5de1d5a0fbe26a

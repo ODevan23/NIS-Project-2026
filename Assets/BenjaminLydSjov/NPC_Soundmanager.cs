@@ -19,6 +19,8 @@ public class NPC_Soundmanager : MonoBehaviour
 
     public static NPC_Soundmanager Instance_sound;
 
+    private BeatUpShift fightManager;
+
     private Drunkeffect drunkEffect;
 
     InkDialogue inkDialogues;
@@ -35,6 +37,8 @@ public class NPC_Soundmanager : MonoBehaviour
     private void Start()
     {
         drunkEffect = FindObjectOfType<Drunkeffect>();
+        drunkEffect = FindObjectOfType<Drunkeffect>();
+        fightManager = FindObjectOfType<BeatUpShift>();
     }
 
     public void storys()
@@ -93,6 +97,11 @@ public class NPC_Soundmanager : MonoBehaviour
             SetWobble(VoiceLine_5);
             SetBlurr(VoiceLine_5);
             Setslowspeech(VoiceLine_5);
+        });
+
+        inkDialogues.story.BindExternalFunction("StartFight", () =>
+        {
+            fightManager.StartFight();
         });
     }
 

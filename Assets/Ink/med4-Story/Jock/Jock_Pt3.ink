@@ -1,6 +1,7 @@
 EXTERNAL Voice1(Audios)
 EXTERNAL Voice2(Audios2)
 EXTERNAL Achievement(Achievement)
+EXTERNAL StartFight()
 
 Mener du virkelig at det er dig igen????? 
 ~Voice1("Starting")
@@ -18,6 +19,7 @@ DET DER GIDER JEG KRAFT EMMENDE IK!
 ->Fight
 
 == Fight ==
+~StartFight()
 * [SLÅS!] -> Ends
 
 ->Ends

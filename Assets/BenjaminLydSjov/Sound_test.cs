@@ -15,6 +15,7 @@ public class Sound_test : MonoBehaviour
         // Start and hold the event instance so it can be controlled
         soundInstance = RuntimeManager.CreateInstance(Sound1);
         soundInstance.set3DAttributes(RuntimeUtils.To3DAttributes(transform.position));
+        soundInstance = Audiomanager.instance.PlaySound(Sound1, transform.position);
     }
 
     void Update()

@@ -7,7 +7,7 @@
 [LOG] OutputWASAPI::init                       : Output buffer size: 4096 samples, latency: 0.00ms, period: 10.00ms, DSP buffer: 1024 * 4
 [LOG] Thread::initThread                       : Init FMOD stream thread. Affinity: 0x4000000000000003, Priority: 0xFFFF7FFB, Stack Size: 98304, Semaphore: No, Sleep Time: 10, Looping: Yes.
 [LOG] Thread::initThread                       : Init FMOD mixer thread. Affinity: 0x4000000000000001, Priority: 0xFFFF7FFA, Stack Size: 81920, Semaphore: No, Sleep Time: 0, Looping: Yes.
-[LOG] AsyncManager::init                       : manager 000001A8DB65B4F8 isAsync 0 updatePeriod 0.02
+[LOG] AsyncManager::init                       : manager 000001AC5EBD3BA8 isAsync 0 updatePeriod 0.02
 [LOG] AsyncManager::init                       : done
 [LOG] PlaybackSystem::init                     : 
 [LOG] Thread::initThread                       : Init FMOD Studio sample load thread. Affinity: 0x4000000000000003, Priority: 0xFFFF7FFD, Stack Size: 98304, Semaphore: No, Sleep Time: 1, Looping: No.
@@ -35,88 +35,52 @@
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
 [LOG] Thread::initThread                       : Init FMOD nonblocking thread (0). Affinity: 0x4000000000000003, Priority: 0xFFFF7FFC, Stack Size: 114688, Semaphore: Yes, Sleep Time: 0, Looping: Yes.
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8C1C87688, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8C1C87688
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC2DA0C678, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0C678
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC279158C0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC991990C0
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
 [LOG] Thread::initThread                       :     Init FMOD file thread. Affinity: 0x4000000000000003, Priority: 0xFFFF7FFC, Stack Size: 65536, Semaphore: No, Sleep Time: 10, Looping: Yes.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8C1C87688
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AAF22CCE18, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AAF22CCE18
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC19976620
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AAF22CCE18
-[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001A8C1C87688)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AAF2377D28)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001ABF5485598)
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8C1C86FC8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8C1C86FC8
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC27914740
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8C1C86FC8
-[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001AAF22CCE18)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AAF237ADE8)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC17C33CA8)
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0C678
 [LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19AC0298
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8C18067B8
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='Friend_Pt1_L1', format=5, channels=2, frequency=48000, lengthbytes=39552, lengthpcm=166846, pcmblocksize=0, loopstart=0, loopend=166153, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.276873.
-[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001A8C1C86FC8)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AAF2377D28)
-[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001A8C6FDD098)
+[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001AC2DA0C678)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC213DB998)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001A8DACF6D68)
 [LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19AC5B48
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AAF1141138
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='Friend_Pt1_L2', format=5, channels=2, frequency=48000, lengthbytes=38304, lengthpcm=179769, pcmblocksize=0, loopstart=0, loopend=179076, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.310360.
@@ -125,123 +89,123 @@
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19FBE838
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8C18067B8
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='Friend_Pt1_L3', format=5, channels=2, frequency=48000, lengthbytes=69504, lengthpcm=305308, pcmblocksize=0, loopstart=0, loopend=304614, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.295557.
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AAF29E58D8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AAF29E58D8
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AACF99C168, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AACF99C168
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC4D10
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025FD0
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AACF53B158, queue head = 000001AC25316FC8, queue count = 0
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AACF99C9D8, queue head = 000001AC2E5E0D48, queue count = 0
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC19863CB8, queue head = 000001AC25316FC8, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AACF99BFB8, queue head = 000001AC2E5E0D48, queue count = 1
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC25EFF478, queue head = 000001AC25316FC8, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AACF99B3E8, queue head = 000001AC2E5E0D48, queue count = 2
 [LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 416
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 1824
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AC19C82458
+[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AAF1141B88
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
 [LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             :     Sample 0/1: name='Silence', format=5, channels=2, frequency=48000, lengthbytes=288, lengthpcm=88846, pcmblocksize=0, loopstart=0, loopend=88614, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.000000.
-[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AAF29E58D8
-[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AACF53B158
-[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AACF99C168
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AACF99C9D8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2B3EE08
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
-[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC5AD0
-[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D026750
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AC19C7F6F8
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AAF1141B88
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
 [LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             :     Sample 0/1: name='beerpour-91033', format=5, channels=2, frequency=48000, lengthbytes=116416, lengthpcm=432000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.748383.
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AACF53B158
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC19863CB8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AACF99C9D8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AACF99BFB8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC3F50
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027290
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC19863CB8
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFF478
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AACF99BFB8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AACF99B3E8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC4090
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027010
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFF478
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AACF99B3E8
 [LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 53152
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 3040
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19C80B98
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8C18069C8
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='BouncerPt1_L1', format=5, channels=2, frequency=48000, lengthbytes=25344, lengthpcm=112154, pcmblocksize=0, loopstart=0, loopend=111691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.125191.
@@ -250,14 +214,14 @@
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 53152
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 3040
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19C80778
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8DACC6138
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='BouncerPt1_L2', format=5, channels=2, frequency=48000, lengthbytes=27584, lengthpcm=123923, pcmblocksize=0, loopstart=0, loopend=123230, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.298491.
@@ -266,14 +230,14 @@
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 18368
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 1824
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB94105D88
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AAF1141B88
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='JockPt1_L1', format=5, channels=2, frequency=48000, lengthbytes=18240, lengthpcm=87231, pcmblocksize=0, loopstart=0, loopend=86307, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.127583.
@@ -282,247 +246,718 @@
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB941048E8
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC5DA92618
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='JockPt3_L2', format=5, channels=2, frequency=48000, lengthbytes=19008, lengthpcm=84462, pcmblocksize=0, loopstart=0, loopend=83768, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.923362.
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC25EFF628, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFF628
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC41D0
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFF628
-[LOG] SoundI::release                          : ear-ring-104945 (000001AAF29E58D8)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AAF237BC88)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001A8C6FDD248)
-[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             : exinfo->length             = 20032
-[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 1824
-[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
-[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
-[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB94105D88
-[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
-[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
-[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Bartender_Pt1_L1', format=5, channels=2, frequency=48000, lengthbytes=19872, lengthpcm=90231, pcmblocksize=0, loopstart=0, loopend=89307, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.168877.
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC25EFF988, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFF988
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC5350
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFF988
-[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             : exinfo->length             = 912224
-[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 13632
-[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
-[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
-[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB70FDD3C8
-[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
-[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
-[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Friend_Pt2_L1', format=5, channels=2, frequency=48000, lengthbytes=70208, lengthpcm=294692, pcmblocksize=0, loopstart=0, loopend=293999, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.290232.
-[LOG] SoundI::release                          : ear-ring-104945 (000001AC25EFF988)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001ABB9E3D238)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AC27297EA8)
-[LOG] SoundI::release                          : ear-ring-104945 (000001AC25EFF628)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001ABB9E3D718)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001ABF54884D8)
+[LOG] SoundI::release                          : ear-ring-104945 (000001AACF99C168)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001A8C1A8E418)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ABF549A3B8)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC25EFF7D8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFF7D8
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549B9A8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549B9A8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC41D0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC283015F0
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt2_L2', format=5, channels=2, frequency=48000, lengthbytes=163392, lengthpcm=733385, pcmblocksize=0, loopstart=0, loopend=732691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.350345.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFF7D8
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC27297EA8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27297EA8
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27297EA8
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549B9A8
+[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001ABF549B9A8)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC213D76F8)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001A8DACF6D68)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549D4A8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549D4A8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28301730
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549D4A8
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC25EFF988, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFF988
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549B648, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549B648
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC3CD0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC283015F0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549F4B8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549BEB8, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549B648
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549F4B8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28301870
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549F4B8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549BEB8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28300470
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549BEB8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] SoundI::release                          : ear-ring-104945 (000001ABF549D4A8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC213DCD18)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC16B2CFF8)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549B498, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549B498
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC283005B0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549B498
+[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001ABF549B498)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC2D5950A8)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC2DA0B088)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51D918, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51D918
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027C90
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51CEF8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51D918
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51CEF8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027F10
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DFD8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51E4E8, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51CEF8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DFD8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027150
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DFD8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E4E8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D028050
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E4E8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 20032
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 1824
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB715A0368
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Bartender_Pt1_L1', format=5, channels=2, frequency=48000, lengthbytes=19872, lengthpcm=90231, pcmblocksize=0, loopstart=0, loopend=89307, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.168877.
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51E698, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E698
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025210
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E698
+[LOG] SoundI::release                          : ear-ring-104945 (000001ACBA51D918)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC2D5950A8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC2DA0B598)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001ABB9C8FC98
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Friend_Pt2_L1', format=5, channels=2, frequency=48000, lengthbytes=70208, lengthpcm=294692, pcmblocksize=0, loopstart=0, loopend=293999, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.290232.
+[LOG] SoundI::release                          : ear-ring-104945 (000001ACBA51E698)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC213D9438)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBC9FC0B8)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549AC28, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549AC28
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28301C30
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt2_L2', format=5, channels=2, frequency=48000, lengthbytes=163392, lengthpcm=733385, pcmblocksize=0, loopstart=0, loopend=732691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.350345.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549AC28
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC27382908, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27382908
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27382908
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548D428, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548D428
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28301730
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548D428
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548EBC8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548EBC8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC28301D70
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548EBC8
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548BE38, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548BE38
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD522C50
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF548F798, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF548F5E8, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548BE38
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548F798
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD521210
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AB70FD1E48
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             :     Sample 0/1: name='cough-82181', format=5, channels=1, frequency=48000, lengthbytes=26880, lengthpcm=195604, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.827087.
+[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AB70FD1E48
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             :     Sample 0/1: name='a-celebratory-toast-99672', format=5, channels=2, frequency=48000, lengthbytes=19936, lengthpcm=168192, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.204193.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548F798
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548F5E8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD5229D0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 6000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='car-passing-by-272055', format=5, channels=1, frequency=48000, lengthbytes=214496, lengthpcm=1270177, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.492035.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548F5E8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001ABB9C8FC98
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='JockPt2_L1', format=5, channels=2, frequency=48000, lengthbytes=21888, lengthpcm=99692, pcmblocksize=0, loopstart=0, loopend=98768, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.233594.
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC27382908, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27382908
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27382908
+[LOG] SoundI::release                          : ear-ring-104945 (000001ABF548EBC8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBD5246E8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBA51E338)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51C9E8, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51EBA8, queue head = 000001AC2E5E0D48, queue count = 4
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51C9E8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51C9E8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548FAF8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548FAF8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD521C10
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC27382908, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='NOKIA RINGTONE [1994]', format=5, channels=2, frequency=48000, lengthbytes=100288, lengthpcm=579291, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.694611.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548FAF8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27382908
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27382908
+[LOG] SoundI::release                          : NOKIA RINGTONE [1994] (000001ABF548FAF8)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC5F476D88)
+[LOG] SoundI::release                          :     NOKIA RINGTONE [1994] (000001AC2DA0B3E8)
+[LOG] SoundI::release                          : Friend_Pt2_L2 (000001ABF549AC28)
+[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001AC98C8CE38)
+[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001AC27382908)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51CB98, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51CB98
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025350
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51ED58, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51CB98
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51ED58
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D027C90
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51D408, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51ED58
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51D408
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBCC07D88, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025210
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 4
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51C9E8, queue head = 000001AC2E5E0D48, queue count = 5
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51EBA8, queue head = 000001AC2E5E0D48, queue count = 6
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51D408
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07D88
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5DA4F8B0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07D88
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51C9E8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51C9E8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51F268, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51F268
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D026390
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 6000
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='car-passing-by-272055', format=5, channels=1, frequency=48000, lengthbytes=214496, lengthpcm=1270177, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.492035.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51F268
+[LOG] SoundI::release                          : car-passing-by-272055 (000001ABF548F5E8)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001ACBD527948)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001ACBA51C9E8)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC2E4A50B8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2E4A50B8
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC2E489220
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2E4A50B8
+[LOG] SoundI::release                          : ear-ring-104945 (000001ACBA51CB98)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC213DCD18)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBCC06948)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC2E4A5268, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2E4A5268
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5F5FAE40
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2E4A5268
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001ABF548D428)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC2313E208)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ACBA51EBA8)
+[LOG] SoundI::release                          : ear-ring-104945 (000001AC2E4A50B8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC5EABD4A8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC5D46AE68)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC5D465D68, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC5D465D68
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBC7751C0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt2_L2', format=5, channels=2, frequency=48000, lengthbytes=163392, lengthpcm=733385, pcmblocksize=0, loopstart=0, loopend=732691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.350345.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC5D465D68
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51EBA8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51E848, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E848
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025350
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='people-walking-on-small-stones-27943', format=5, channels=2, frequency=48000, lengthbytes=264672, lengthpcm=1352448, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.676056.
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC17C33288, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFF988
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC17C33288
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51C328, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E848
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51C328
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC4310
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D026110
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC231FCC08, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC17C33288
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC231FCC08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51C328
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBA51CB98, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51CB98
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
-[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC231FCF68, queue head = 000001AC25316FC8, queue count = 0
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC4450
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025710
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
+[LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank : mode 02010082
+[LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51D918, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51CB98
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51D918
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D025490
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC231FC6F8, queue head = 000001AC25316FC8, queue count = 1
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001A8C6FDD098, queue head = 000001AC25316FC8, queue count = 2
-[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2B3EE08
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
-[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
-[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AC19FBE838
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
-[LOG] SystemI::createSoundInternal             :     Sample 0/1: name='cough-82181', format=5, channels=1, frequency=48000, lengthbytes=26880, lengthpcm=195604, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.827087.
-[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC231FCC08
-[LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC231FCF68
-[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 00000018E2B3EE08
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1377600
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2080
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFDFA535B90
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC5350
-[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFDFA535C70
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 000001AC19FBE838
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
-[LOG] SystemI::createSoundInternal             :     Sample 0/1: name='a-celebratory-toast-99672', format=5, channels=2, frequency=48000, lengthbytes=19936, lengthpcm=168192, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.204193.
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DC78, queue head = 000001AC2E5E0D48, queue count = 0
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='FEST1', format=5, channels=2, frequency=48000, lengthbytes=1376576, lengthpcm=5472000, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.852859.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC231FCF68
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC231FC6F8
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0EB08, queue head = 000001AC2E5E0D48, queue count = 4
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 5
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC5D467D78, queue head = 000001AC2E5E0D48, queue count = 6
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51E338, queue head = 000001AC2E5E0D48, queue count = 7
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51D918
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DC78
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC5490
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D0255D0
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 6000
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='car-passing-by-272055', format=5, channels=1, frequency=48000, lengthbytes=214496, lengthpcm=1270177, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.492035.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC231FC6F8
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8C6FDD098
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8C6FDD098
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DC78
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC5D467D78
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC5D467D78
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E338
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E338
 [LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8C5371B58
-[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
-[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
-[LOG] SystemI::createSoundInternal             : Sample 0/1: name='JockPt2_L1', format=5, channels=2, frequency=48000, lengthbytes=21888, lengthpcm=99692, pcmblocksize=0, loopstart=0, loopend=98768, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.233594.
-[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
-[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
-[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
-[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
-[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
-[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
-[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB70FDDC08
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB715A4988
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='Bartender_Pt2_L1', format=5, channels=2, frequency=48000, lengthbytes=18496, lengthpcm=75692, pcmblocksize=0, loopstart=0, loopend=74768, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.117654.
@@ -531,252 +966,347 @@
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001A8C5371B58
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB70FCFD48
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='Bartender_Pt2_L2', format=5, channels=2, frequency=48000, lengthbytes=33344, lengthpcm=149308, pcmblocksize=0, loopstart=0, loopend=148384, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.236933.
-[LOG] SoundI::release                          :  (000001AC521C8A68)
-[LOG] SoundI::release                          :     Friend_Pt1_L1 (000001AAF23783A8)
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8DACF5AD8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8DACF5AD8
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC278EB570
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8DACF5AD8
-[LOG] SoundI::release                          : ear-ring-104945 (000001AC17C33288)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001ABB9E3DF38)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AC27297CF8)
-[LOG] SoundI::release                          : Friend_Pt2_L2 (000001AC25EFF7D8)
-[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001ABB9E3D098)
-[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001AC27297EA8)
-[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
-[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC25EFFB38, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC25EFFB38
-[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
-[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
-[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
-[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
-[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC24FC41D0
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
-[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
-[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt3_L1', format=5, channels=2, frequency=48000, lengthbytes=152864, lengthpcm=673385, pcmblocksize=0, loopstart=0, loopend=672691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.190178.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC25EFFB38
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8DACF6BB8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8DACF6BB8
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8DACF6BB8
-[LOG] SoundI::release                          : ear-ring-104945 (000001A8DACF5AD8)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AACC2BE8C8)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AC25EFFCE8)
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF5485AA8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF5485AA8
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBCC06E58, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC06E58
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001A8DB8B68F0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5DA4E9B0
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 6000
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='car-passing-by-272055', format=5, channels=1, frequency=48000, lengthbytes=214496, lengthpcm=1270177, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.492035.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF5485AA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC06E58
+[LOG] SoundI::release                          : car-passing-by-272055 (000001ACBA51F268)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC5EABB288)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC5D467D78)
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF5489918, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF5489918
-[LOG] SoundI::release                          : car-passing-by-272055 (000001AC231FC6F8)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC929A5A18, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC929A5A18
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
-[LOG] SoundI::release                          :         car-passing-by-272055 (000001ABBA80E028)
-[LOG] SystemI::createSoundInternal             :         exinfo->cbsize             = 224
-[LOG] SoundI::release                          :         car-passing-by-272055 (000001AC27298208)
-[LOG] SystemI::createSoundInternal             :         exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001A8DB8B6B70
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5D026B10
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51EBA8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt3_L1', format=5, channels=2, frequency=48000, lengthbytes=152864, lengthpcm=673385, pcmblocksize=0, loopstart=0, loopend=672691, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.190178.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC929A5A18
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC5D46A298, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51EBA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC5D46A298
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC5D46A298
+[LOG] SoundI::release                          : ear-ring-104945 (000001ACBA51C328)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC213DA478)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBCC07F38)
+[LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBCC07A28, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07A28
+[LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 912224
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 13632
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AC5DA4D830
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Friend_Pt3_L2', format=5, channels=2, frequency=48000, lengthbytes=182304, lengthpcm=821077, pcmblocksize=0, loopstart=0, loopend=820384, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.313925.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF5489918
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC27298058, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27298058
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27298058
-[LOG] SoundI::release                          : Friend_Pt3_L1 (000001AC25EFFB38)
-[LOG] SoundI::release                          :     Friend_Pt3_L1 (000001AACC2BD068)
-[LOG] SoundI::release                          :     Friend_Pt3_L1 (000001A8DACF6BB8)
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07A28
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBD54FF78, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD54FF78
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD54FF78
+[LOG] SoundI::release                          : Friend_Pt3_L1 (000001AC929A5A18)
+[LOG] SoundI::release                          :     Friend_Pt3_L1 (000001AC5EABB288)
+[LOG] SoundI::release                          :     Friend_Pt3_L1 (000001AC5D46A298)
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF5487AB8, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF5487AB8
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548EBC8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548EBC8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 35776
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 2528
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001A8DB8B80B0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD520D10
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='ear-ring-104945', format=5, channels=1, frequency=48000, lengthbytes=35584, lengthpcm=494208, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.355896.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF5487AB8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548EBC8
 [LOG] SystemI::createSound                     : filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF5485238, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF5485238
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF548ED78, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548ED78
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AACC39B8F0
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD521350
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 2000
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
 [LOG] SystemI::createSound                     :     filename = Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank : mode 02010082
 [LOG] SystemI::createSound                     :     FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF5486168, queue head = 000001AC25316FC8, queue count = 0
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF548FCA8, queue head = 000001AC2E5E0D48, queue count = 0
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='bar-chatter-5979', format=5, channels=2, frequency=48000, lengthbytes=4195360, lengthpcm=17882496, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.784760.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF5485238
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8C6FDD098, queue head = 000001AC25316FC8, queue count = 1
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF5486168
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548ED78
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF548FCA8
 [LOG] SystemI::createSoundInternal             :     Create name='Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank', mode=0x02010082
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC27297CF8, queue head = 000001AC25316FC8, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0EB08, queue head = 000001AC2E5E0D48, queue count = 3
 [LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             :     exinfo->length             = 6568992
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 4
 [LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 70752
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC27298568, queue head = 000001AC25316FC8, queue count = 2
 [LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001AACC39E4B0
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBCC07BD8, queue head = 000001AC2E5E0D48, queue count = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000001ACBD520810
 [LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBD1C9498, queue head = 000001AC2E5E0D48, queue count = 6
 [LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 6000
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51E338, queue head = 000001AC2E5E0D48, queue count = 7
 [LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBCC07518, queue head = 000001AC2E5E0D48, queue count = 8
 [LOG] SystemI::createSoundInternal             :     Stream 0/1: name='car-passing-by-272055', format=5, channels=1, frequency=48000, lengthbytes=214496, lengthpcm=1270177, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.492035.
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF5486168
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8C6FDD098
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8C6FDD098
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27297CF8
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27297CF8
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27298568
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27298568
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF548FCA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E338
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E338
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07518
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07518
+[LOG] SoundI::release                          : Friend_Pt2_L2 (000001AC5D465D68)
+[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001ACBD524888)
+[LOG] SoundI::release                          :     Friend_Pt2_L2 (000001ACBA51EBA8)
 [LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
 [LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
 [LOG] SystemI::createSoundInternal             : exinfo->length             = 6568992
 [LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 70752
 [LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
-[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2B3EE08
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 00000018E2C3F148
 [LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
 [LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
 [LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFDFA535B90
 [LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFDFA535B50
 [LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFDFA535C70
 [LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFDFA535D30
-[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AC19C83D18
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 000001AB70FCBB48
 [LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
 [LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
 [LOG] SystemI::createSoundInternal             : Sample 0/1: name='JockPt3_L1', format=5, channels=2, frequency=48000, lengthbytes=18176, lengthpcm=81923, pcmblocksize=0, loopstart=0, loopend=80999, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.482396.
-[LOG] SoundI::release                          :  (000001ABF502F4B8)
-[LOG] SoundI::release                          :     BouncerPt1_L1 (000001AAF237B468)
+[LOG] SoundI::release                          :  (000001AC98BC3C38)
+[LOG] SoundI::release                          :     JockPt1_L1 (000001AC5EABAC08)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ACBD54FF78, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD54FF78
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD54FF78
+[LOG] SoundI::release                          : ear-ring-104945 (000001ABF548EBC8)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001AC98C8B918)
+[LOG] SoundI::release                          :     ear-ring-104945 (000001ACBD550998)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0EB08, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBD550128, queue head = 000001AC2E5E0D48, queue count = 4
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBCC07BD8, queue head = 000001AC2E5E0D48, queue count = 5
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBD1C9498, queue head = 000001AC2E5E0D48, queue count = 6
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0ECB8, queue head = 000001AC2E5E0D48, queue count = 7
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51E338, queue head = 000001AC2E5E0D48, queue count = 8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD550128
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD550128
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0ECB8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0ECB8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E338
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E338
 [LOG] SystemI::mixerSuspend                    : Suspending output.
 [LOG] SystemI::mixerResume                     : Resuming output.
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001A8C6FDD098, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001A8C6FDD098
-[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001AB946F3D78, queue head = 000001AC25316FC8, queue count = 0
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC27297CF8, queue head = 000001AC25316FC8, queue count = 1
-[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AB946F3F28, queue head = 000001AC25316FC8, queue count = 2
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001A8C6FDD098
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AB946F3D78
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AB946F3D78
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC27297CF8
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC27297CF8
-[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AB946F3F28
-[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AB946F3F28
-[LOG] SoundI::release                          :  (000001ABF502E7C8)
-[LOG] SoundI::release                          :     BouncerPt1_L2 (000001AAF23856E8)
-[LOG] SoundI::release                          :  (000001ABF50315C8)
-[LOG] SoundI::release                          :     JockPt1_L1 (000001AAF2386728)
-[LOG] SoundI::release                          :  (000001ABF5031008)
-[LOG] SoundI::release                          :     Bartender_Pt1_L1 (000001ABB9E40CB8)
-[LOG] SoundI::release                          :  (000001AC24CA94E8)
-[LOG] SoundI::release                          :     Friend_Pt2_L1 (000001ABB9E3D578)
-[LOG] SoundI::release                          :  (000001AC521D1E78)
-[LOG] SoundI::release                          :     JockPt2_L1 (000001AACC2BE588)
-[LOG] SoundI::release                          :  (000001AC521D67C8)
-[LOG] SoundI::release                          :     Bartender_Pt2_L1 (000001AACC2BE3E8)
-[LOG] SoundI::release                          :  (000001AC521D5DB8)
-[LOG] SoundI::release                          :     Bartender_Pt2_L2 (000001AACC2BE728)
-[LOG] SoundI::release                          :  (000001AC521C46D8)
-[LOG] SoundI::release                          :     JockPt3_L1 (000001AACF62D1A8)
-[LOG] SoundI::release                          :  (000001ABF502D238)
-[LOG] SoundI::release                          :     JockPt3_L2 (000001ABB9E3DBF8)
-[LOG] SoundI::release                          :  (000001AC521C0628)
-[LOG] SoundI::release                          :     Silence (000001AAF2379248)
-[LOG] SoundI::release                          :  (000001AC521DE648)
-[LOG] SoundI::release                          :     Friend_Pt1_L3 (000001AAF237A768)
-[LOG] SoundI::release                          : Friend_Pt3_L2 (000001ABF5489918)
-[LOG] SoundI::release                          :     Friend_Pt3_L2 (000001A8FFC0CB18)
-[LOG] SoundI::release                          :     Friend_Pt3_L2 (000001AC27298058)
-[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001AC25EFF988)
-[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ABB9E3D238)
-[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC27298568)
-[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001AACF53B158)
-[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AAF23793E8)
-[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001A8C6FDD5A8)
-[LOG] SoundI::release                          : FEST1 (000001AC231FCF68)
-[LOG] SoundI::release                          :     FEST1 (000001ABBA80DE88)
-[LOG] SoundI::release                          :     FEST1 (000001AC27297B48)
-[LOG] SoundI::release                          : FEST1 (000001AC25EFF478)
-[LOG] SoundI::release                          :     FEST1 (000001AAF237D4E8)
-[LOG] SoundI::release                          :     FEST1 (000001AB7123F6A8)
-[LOG] SoundI::release                          : car-passing-by-272055 (000001ABF5486168)
-[LOG] SoundI::release                          :     car-passing-by-272055 (000001ABB9E3D718)
-[LOG] SoundI::release                          :     car-passing-by-272055 (000001AB946F3F28)
-[LOG] SoundI::release                          : car-passing-by-272055 (000001ABF5485AA8)
-[LOG] SoundI::release                          :     car-passing-by-272055 (000001AAF2DC58A8)
-[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC27297CF8)
-[LOG] SoundI::release                          : bar-chatter-5979 (000001AC19863CB8)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001AAF237C7E8)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001A8C6FDD098)
-[LOG] SoundI::release                          : bar-chatter-5979 (000001ABF5485238)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001ABBA80E028)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001AB946F3D78)
-[LOG] SoundI::release                          : bar-chatter-5979 (000001AC231FCC08)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001ABBA80FD68)
-[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC272988C8)
-[LOG] SoundI::release                          : ear-ring-104945 (000001ABF5487AB8)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AACC2BCD28)
-[LOG] SoundI::release                          :     ear-ring-104945 (000001AB946F5878)
-[LOG] SoundI::release                          :  (000001AC521C1768)
-[LOG] SoundI::release                          :     beerpour-91033 (000001AAF2379588)
-[LOG] SoundI::release                          :  (000001AC24CA7548)
-[LOG] SoundI::release                          :     a-celebratory-toast-99672 (000001ABBA80D4C8)
-[LOG] SoundI::release                          :  (000001AC24CAB038)
-[LOG] SoundI::release                          :     cough-82181 (000001ABBA810588)
-[LOG] SoundI::release                          :  (000001AC521C7A98)
-[LOG] SoundI::release                          :     Friend_Pt1_L2 (000001AAF2378D68)
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABF549E228, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::add                         : add sound to async queue : soundi = 000001ABEF982BA8, queue head = 000001AC2E5E0D48, queue count = 0
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC2DA0BE08, queue head = 000001AC2E5E0D48, queue count = 1
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0EB08, queue head = 000001AC2E5E0D48, queue count = 2
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51DE28, queue head = 000001AC2E5E0D48, queue count = 3
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBD550128, queue head = 000001AC2E5E0D48, queue count = 4
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBD1C9498, queue head = 000001AC2E5E0D48, queue count = 5
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBCC07BD8, queue head = 000001AC2E5E0D48, queue count = 6
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001AC52A0ECB8, queue head = 000001AC2E5E0D48, queue count = 7
+[LOG] AsyncThread::add                         :     add sound to async queue : soundi = 000001ACBA51E338, queue head = 000001AC2E5E0D48, queue count = 8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABF549E228
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ABEF982BA8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC2DA0BE08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0EB08
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51DE28
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD550128
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD550128
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBD1C9498
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBCC07BD8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001AC52A0ECB8
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001AC52A0ECB8
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 000001ACBA51E338
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 000001ACBA51E338
+[LOG] SoundI::release                          :  (000001AC21359328)
+[LOG] SoundI::release                          :     Friend_Pt1_L1 (000001AC213DC838)
+[LOG] SoundI::release                          :  (000001AC21357C28)
+[LOG] SoundI::release                          :     BouncerPt1_L1 (000001AC213DA618)
+[LOG] SoundI::release                          :  (000001ACBD1AD718)
+[LOG] SoundI::release                          :     BouncerPt1_L2 (000001AC98F3C688)
+[LOG] SoundI::release                          :  (000001AC2E287698)
+[LOG] SoundI::release                          :     Bartender_Pt1_L1 (000001A8C6DFCF38)
+[LOG] SoundI::release                          :  (000001AC5E9EB818)
+[LOG] SoundI::release                          :     Friend_Pt2_L1 (000001AC5EABCE28)
+[LOG] SoundI::release                          :  (000001AC2E285B48)
+[LOG] SoundI::release                          :     Bartender_Pt2_L1 (000001AC5F4768A8)
+[LOG] SoundI::release                          :  (000001AC927A63F8)
+[LOG] SoundI::release                          :     Bartender_Pt2_L2 (000001ACB9683F48)
+[LOG] SoundI::release                          :  (000001AC927A31A8)
+[LOG] SoundI::release                          :     JockPt3_L1 (000001ACB96833E8)
+[LOG] SoundI::release                          :  (000001AC98BC0708)
+[LOG] SoundI::release                          :     beerpour-91033 (000001AC5EABBDE8)
+[LOG] SoundI::release                          : Friend_Pt3_L2 (000001ACBCC07A28)
+[LOG] SoundI::release                          :     Friend_Pt3_L2 (000001AC98C8A738)
+[LOG] SoundI::release                          :     Friend_Pt3_L2 (000001ACBD54FF78)
+[LOG] SoundI::release                          : FEST1 (000001ACBCC07D88)
+[LOG] SoundI::release                          :     FEST1 (000001AC98C8AC18)
+[LOG] SoundI::release                          :     FEST1 (000001AC52A0E958)
+[LOG] SoundI::release                          : FEST1 (000001ABF548F798)
+[LOG] SoundI::release                          :     FEST1 (000001ACBD523368)
+[LOG] SoundI::release                          :     FEST1 (000001ACBA51EF08)
+[LOG] SoundI::release                          : FEST1 (000001ACBA51D918)
+[LOG] SoundI::release                          :     FEST1 (000001AC213D95D8)
+[LOG] SoundI::release                          :     FEST1 (000001ACBCC076C8)
+[LOG] SoundI::release                          : FEST1 (000001AACF99B3E8)
+[LOG] SoundI::release                          :     FEST1 (000001A8C1A8F5F8)
+[LOG] SoundI::release                          :     FEST1 (000001ABF549AA78)
+[LOG] SoundI::release                          : FEST1 (000001ABF549BEB8)
+[LOG] SoundI::release                          :     FEST1 (000001AC213D73B8)
+[LOG] SoundI::release                          :     FEST1 (000001ABEFC21A78)
+[LOG] SoundI::release                          : FEST1 (000001ACBA51E4E8)
+[LOG] SoundI::release                          :     FEST1 (000001A8C6DFD0D8)
+[LOG] SoundI::release                          :     FEST1 (000001AC2DA0B238)
+[LOG] SoundI::release                          : car-passing-by-272055 (000001ACBA51DC78)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC213DAE38)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001ACBCC07BD8)
+[LOG] SoundI::release                          : car-passing-by-272055 (000001ABF548FCA8)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC98C8C138)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001AC52A0ECB8)
+[LOG] SoundI::release                          : car-passing-by-272055 (000001ACBCC06E58)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001ACB9683DA8)
+[LOG] SoundI::release                          :     car-passing-by-272055 (000001ACBD1C9498)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001ACBA51ED58)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC213D9438)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ACBCC080E8)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001AC2E4A5268)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ACBD5258C8)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ACBA51E338)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001ACBA51E848)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC213DB318)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ACBCC07518)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001AACF99C9D8)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001A8C1A8E5B8)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001ABF549BD08)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001ABF549B648)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC213DB998)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001A8DACF7278)
+[LOG] SoundI::release                          : people-walking-on-small-stones-27943 (000001ACBA51CEF8)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC2D5953E8)
+[LOG] SoundI::release                          :     people-walking-on-small-stones-27943 (000001AC2DA0CB88)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001AACF99BFB8)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001A8C1A91818)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ABF549E228)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ABF548BE38)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ACBD526C48)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ACBA51DE28)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ABF549F4B8)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC213D7078)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ABEF982BA8)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ACBA51DFD8)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001A8C6DFCD98)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC2DA0BE08)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ACBA51CB98)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC213DA7B8)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ACBCC08448)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ACBA51D408)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC98C8CE38)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC52A0EB08)
+[LOG] SoundI::release                          : bar-chatter-5979 (000001ABF548ED78)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001AC98C8DCD8)
+[LOG] SoundI::release                          :     bar-chatter-5979 (000001ACBD550128)
+[LOG] SoundI::release                          :  (000001AC5E9E8A18)
+[LOG] SoundI::release                          :     JockPt2_L1 (000001AC5EABAA68)
+[LOG] SoundI::release                          :  (000001AC986B6A18)
+[LOG] SoundI::release                          :     JockPt3_L2 (000001AC2D7A5548)
+[LOG] SoundI::release                          :  (000001ACBD52F088)
+[LOG] SoundI::release                          :     a-celebratory-toast-99672 (000001ACB9683A68)
+[LOG] SoundI::release                          :  (000001ACBD52C568)
+[LOG] SoundI::release                          :     cough-82181 (000001AC2131EC18)
+[LOG] SoundI::release                          :  (000001AC98BC1848)
+[LOG] SoundI::release                          :     soraatwod-punch-416719 (1) (000001AC5EABDB28)
+[LOG] SoundI::release                          :  (000001AC98BC0FA8)
+[LOG] SoundI::release                          :     Silence (000001AC5EABA248)
+[LOG] SoundI::release                          :  (000001AC98BC0CC8)
+[LOG] SoundI::release                          :     Friend_Pt1_L2 (000001AC5EABD168)
+[LOG] SoundI::release                          :  (000001AC21357D98)
+[LOG] SoundI::release                          :     Friend_Pt1_L3 (000001AC213D83F8)
 [LOG] Thread::callback                         : FMOD Studio update thread finished.
 [LOG] Thread::callback                         : FMOD Studio bank load thread finished.
 [LOG] Profile::disconnectAll                   : Profiler disconnecting all clients
