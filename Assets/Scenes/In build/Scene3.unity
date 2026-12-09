@@ -8160,7 +8160,7 @@ PrefabInstance:
     - target: {fileID: 6174832830650169698, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: inkJSONAsset
       value: 
-      objectReference: {fileID: 4900000, guid: cb7a6b420fe335d4e923d0f440e4211a, type: 3}
+      objectReference: {fileID: 4900000, guid: a38686c9bc081cb43af915938e206c58, type: 3}
     - target: {fileID: 6174832830650169698, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: dialogueCanvas
       value: 

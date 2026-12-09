@@ -7603,7 +7603,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_2.Path
-      value: event:/Silence/Silence
+      value: event:/Jock/JockPt3_L2
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_3.Path
@@ -7635,19 +7635,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_2.Guid.Data1
-      value: -21981516
+      value: 1360905802
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_2.Guid.Data2
-      value: 1339048043
+      value: 1274793256
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_2.Guid.Data3
-      value: 1364795578
+      value: -1107935840
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_2.Guid.Data4
-      value: 1173012356
+      value: 2129306308
       objectReference: {fileID: 0}
     - target: {fileID: 3766465227722353795, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: AudioLine_3.Guid.Data1
@@ -7716,7 +7716,7 @@ PrefabInstance:
     - target: {fileID: 6174832830650169698, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: inkJSONAsset
       value: 
-      objectReference: {fileID: 4900000, guid: 2dd44e9e20342a5468553a5cbf61a51e, type: 3}
+      objectReference: {fileID: 4900000, guid: 1c6f7ea242e9684418ac40ef6adf9aa4, type: 3}
     - target: {fileID: 6174832830650169698, guid: 88c27c9cd57dfcf478203f390880e6ce, type: 3}
       propertyPath: dialogueCanvas
       value: 

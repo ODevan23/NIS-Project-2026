@@ -7,14 +7,19 @@ Mener du virkelig at det er dig igen?????
 ->My_Choices
 
 == My_Choices ==
-  * [Du bliver vred og råber tilbage] -> Story
-  * [Du bliver vred og råber tilbage] -> Story
-  * [Du bliver vred og råber tilbage] -> Story
+  * [SKAL VI SLÅS?!] -> Story
+  * [SKAL VI SLÅS?!] -> Story
+  * [SKAL VI SLÅS?!] -> Story
   
-== Story ==
+ == Story ==
 ~Voice2("Starting")
 DET DER GIDER JEG KRAFT EMMENDE IK!
 ~Achievement(4)
+->Fight
+
+== Fight ==
+* [SLÅS!] -> Ends
+
 ->Ends
 
 == Ends ==
