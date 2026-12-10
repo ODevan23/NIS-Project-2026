@@ -75,4 +75,33 @@ public class SceneTransititoner : MonoBehaviour
     {
         StartCoroutine(FadeTimer(fadeOutTime));
     }
+
+    public void MainMenuTransition()
+{
+    StartCoroutine(SceneTransitionToIndex(0));
+}
+
+private IEnumerator SceneTransitionToIndex(int sceneIndex)
+{
+    float journey = 0f;
+
+    while (journey < transitionTimer)
+    {
+        journey += Time.deltaTime;
+
+        float percent = Mathf.Clamp01(journey / transitionTimer);
+        float fade = fadeOutCurve.Evaluate(percent);
+
+        transitionPanel.color = new Color(
+            transitionPanel.color.r,
+            transitionPanel.color.g,
+            transitionPanel.color.b,
+            fade
+        );
+
+        yield return null;
+    }
+
+    SceneManager.LoadScene(sceneIndex, LoadSceneMode.Single);
+}
 }

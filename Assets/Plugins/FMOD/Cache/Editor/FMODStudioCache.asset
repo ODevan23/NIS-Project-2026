@@ -15,7 +15,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Bartender.bank
   Name: Bartender
   StudioPath: bank:/Bartender
-  lastModified: 639324174784595483
+  lastModified: 639325024110317360
   FileSizes:
   - Name: Desktop
     Value: 21856
@@ -140,7 +140,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ToiletSounds.bank
   Name: ToiletSounds
   StudioPath: bank:/ToiletSounds
-  lastModified: 639324174841638756
+  lastModified: 639325024110736673
   FileSizes:
   - Name: Desktop
     Value: 950208
@@ -292,7 +292,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Sadguy.bank
   Name: Sadguy
   StudioPath: bank:/Sadguy
-  lastModified: 639324174812456308
+  lastModified: 639325024110621832
   FileSizes:
   - Name: Desktop
     Value: 173472
@@ -394,7 +394,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Music.bank
   Name: Music
   StudioPath: bank:/Music
-  lastModified: 639324174806988329
+  lastModified: 639325024110519883
   FileSizes:
   - Name: Desktop
     Value: 1143584
@@ -573,7 +573,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/HotPerson.bank
   Name: HotPerson
   StudioPath: bank:/HotPerson
-  lastModified: 639324174789792818
+  lastModified: 639325024110367368
   FileSizes:
   - Name: Desktop
     Value: 41376
@@ -692,7 +692,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TheFriend.bank
   Name: TheFriend
   StudioPath: bank:/TheFriend
-  lastModified: 639324174823171487
+  lastModified: 639325024110686449
   FileSizes:
   - Name: Desktop
     Value: 925856
@@ -900,7 +900,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/BarAmbience.bank
   Name: BarAmbience
   StudioPath: bank:/BarAmbience
-  lastModified: 639324174783355952
+  lastModified: 639325024110297349
   FileSizes:
   - Name: Desktop
     Value: 1379680
@@ -947,7 +947,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/ArmyGuy.bank
   Name: ArmyGuy
   StudioPath: bank:/ArmyGuy
-  lastModified: 639324174753066971
+  lastModified: 639325024110215534
   FileSizes:
   - Name: Desktop
     Value: 6639744
@@ -1284,7 +1284,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/SFX_Extra.bank
   Name: SFX_Extra
   StudioPath: bank:/SFX_Extra
-  lastModified: 639324174814407830
+  lastModified: 639325024110601828
   FileSizes:
   - Name: Desktop
     Value: 102144
@@ -1526,7 +1526,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Jock.bank
   Name: Jock
   StudioPath: bank:/Jock
-  lastModified: 639324174790932734
+  lastModified: 639325024110377368
   FileSizes:
   - Name: Desktop
     Value: 20192
@@ -1702,7 +1702,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Bouncer.bank
   Name: Bouncer
   StudioPath: bank:/Bouncer
-  lastModified: 639324174786302828
+  lastModified: 639325024110337355
   FileSizes:
   - Name: Desktop
     Value: 56192
@@ -1778,7 +1778,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Drunkeffect.bank
   Name: Drunkeffect
   StudioPath: bank:/Drunkeffect
-  lastModified: 639324174788372847
+  lastModified: 639325024110347360
   FileSizes:
   - Name: Desktop
     Value: 38304
@@ -1900,7 +1900,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/TooMuchMan.bank
   Name: TooMuchMan
   StudioPath: bank:/TooMuchMan
-  lastModified: 639324174843426635
+  lastModified: 639325024110757710
   FileSizes:
   - Name: Desktop
     Value: 65024
@@ -2135,7 +2135,7 @@ MonoBehaviour:
   - {fileID: 2563479487162537568}
   StringsBanks:
   - {fileID: 3713597276194020830}
-  cacheTime: 639324174843426635
+  cacheTime: 639325024110757710
   cacheVersion: 131623
 --- !u!114 &9795492088328789
 MonoBehaviour:
@@ -2774,7 +2774,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639324174791202947
+  lastModified: 639325024110387373
   FileSizes:
   - Name: Desktop
     Value: 1036
@@ -2900,7 +2900,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Nerds.bank
   Name: Nerds
   StudioPath: bank:/Nerds
-  lastModified: 639324174809906398
+  lastModified: 639325024110569922
   FileSizes:
   - Name: Desktop
     Value: 232448
@@ -2968,7 +2968,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639324174791262692
+  lastModified: 639325024110408153
   FileSizes:
   - Name: Desktop
     Value: 4616
@@ -3586,7 +3586,7 @@ MonoBehaviour:
   Path: Assets/BenjaminLydSjov/Fmod_SoundLibrary/Build/Desktop/Silence.bank
   Name: Silence
   StudioPath: bank:/Silence
-  lastModified: 639324174815439920
+  lastModified: 639325024110631840
   FileSizes:
   - Name: Desktop
     Value: 2240
