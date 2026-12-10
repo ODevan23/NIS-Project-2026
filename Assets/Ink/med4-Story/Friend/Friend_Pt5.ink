@@ -1,11 +1,13 @@
 EXTERNAL Voice1(Audio)
 EXTERNAL Voice2(Audio2)
+EXTERNAL MainMenu()
 ~Voice1("Starting")
 Senere så jeg dig hvor du næsten ikke kunne stå. Jeg spurgte om du var okay, men du råbte et eller andet. Du ville slet ikke have hjælp fra mig o-og du skubbede endda også til mig.  
 ->My_Choices    
 
 == My_Choices ==
  * [Sorry, det må du sgu undskylde..] -> Storys
+ * [Ok, men du skred for mig hele aften, du sgu en dårlig ven] -> Storys2
 
 
 == Storys ==
@@ -18,3 +20,15 @@ Jaer jeg blev fucking sur og skred. Øh... men nu hvor vi snakker om det, så va
  
  == Ends ==
 ->END
+
+== Storys2 ==
+Hvad? Det var sgu dig der blev fuld og dum, tal til mig når du er ædru, FARVEL!
+ * [→] -> Ends3
+
+== Ends3 ==
+~ MainMenu()
+-> Waiting
+
+== Waiting ==
+* [ ]
+    -> Waiting
