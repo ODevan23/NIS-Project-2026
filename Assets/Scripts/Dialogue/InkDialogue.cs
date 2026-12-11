@@ -42,15 +42,19 @@ public class InkDialogue : MonoBehaviour
 				DrinkingController.Instance.Drink(amount);
 			});
 		}
-		 
-		if (SceneTransititoner.Instance != null)
-{
-    		story.BindExternalFunction("MainMenu", () =>
-			{
-    		SceneTransititoner.Instance.MainMenuTransition();
-			});
-}	
-		if (AchievementController.Instance != null)
+
+        story.BindExternalFunction("MainMenu", () =>
+        {
+            if (SceneTransititoner.Instance != null)
+            {
+                SceneTransititoner.Instance.MainMenuTransition();
+            }
+            else
+            {
+                Debug.LogError("SceneTransititoner instance not found!");
+            }
+        });
+        if (AchievementController.Instance != null)
 		{
 			story.BindExternalFunction("Achievement", (string text) => {
 				AchievementController.Instance.UnlockAchievement(text);
