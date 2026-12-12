@@ -27,6 +27,16 @@ public class DrinkingController : MonoBehaviour
         drinkingCam = GetComponent<CinemachineCamera>();
         DrunkVisionController.Instance.UpdateDrunkVision(bloodAlcoholContent);
     }
+
+    public void ResetAlcohol()
+{
+    bloodAlcoholContent = 0f;
+    currentThresholdIndex = 0;
+
+    DrunkVisionController.Instance.UpdateDrunkVision(bloodAlcoholContent);
+
+    Debug.Log("Alcohol amount reset.");
+}
     
     public void Drink(float amount)
     {

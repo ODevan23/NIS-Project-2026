@@ -47,6 +47,7 @@ public class InkDialogue : MonoBehaviour
         {
             if (SceneTransititoner.Instance != null)
             {
+				DrinkingController.Instance.ResetAlcohol();
                 SceneTransititoner.Instance.MainMenuTransition();
             }
             else

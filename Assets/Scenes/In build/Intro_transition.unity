@@ -1030,11 +1030,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   AudioLine_1:
     Guid:
-      Data1: -21981516
-      Data2: 1339048043
-      Data3: 1364795578
-      Data4: 1173012356
-    Path: event:/Silence/Silence
+      Data1: -1762129074
+      Data2: 1332613914
+      Data3: 1156404875
+      Data4: -228780609
+    Path: event:/TheFriend/ringtone
   AudioLine_2:
     Guid:
       Data1: -1416536640

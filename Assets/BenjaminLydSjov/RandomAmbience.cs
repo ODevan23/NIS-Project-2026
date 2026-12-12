@@ -2,7 +2,7 @@ using FMODUnity;
 using FMOD.Studio;
 using UnityEngine;
 using FMOD;
-using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
 using FMODUnityResonance;
 public class RandomAmbience : MonoBehaviour
 {

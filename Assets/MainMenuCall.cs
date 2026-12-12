@@ -7,6 +7,7 @@ public class MainMenuCall : MonoBehaviour
 {
      public void MainMenues()
     {
+        DrinkingController.Instance.ResetAlcohol();
         SceneManager.LoadScene(0);
     }
 }
